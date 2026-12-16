@@ -37,7 +37,7 @@ class MainActivity : AppCompatActivity() {
         email.setText("emeka@bond.com")
         customer.setText("Emeka Bond")
         // initialise the Nomba Android SDK aka Wraith
-        nombaManager = NombaManager.getInstance(this, "293bb9a0-dc25-428d-8f63-d828b9420cd5", clientId = "2e43173e-3e69-4fa2-8168-f4fedbf9a962",main)
+        nombaManager = NombaManager.getInstance(this, "YOUR_ACCOUNT_ID", clientId = "YOUR_CLIENT_ID", main)
         nombaManager?.paymentAmount = amount.text.toString().toDouble()
         nombaManager?.customerEmail = email.text.toString()
         nombaManager?.customerName = customer.text.toString()
